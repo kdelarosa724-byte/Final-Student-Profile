@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+    
+<head>
+<style>
+    body {background-color: rgb(167, 56, 62);}
+    p {color: rgb(250, 246, 246)}
+    h2 {background-color: rgb(125, 21, 26); color: rgb(251, 167, 171);}
+    a {border: 3px; color: aliceblue;}
+    a:link{text-decoration: none; background-color: rgb(125, 21, 26);}
+    a:visited{text-decoration: none;}
+    a:active{text-decoration: none;}
+    a:hover{color:rgb(255, 255, 255); text-decoration: underline; background-color: rgb(167, 56, 62);}
+
+    .ribbon {
+    background-color: rgb(125, 21, 26);
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 10px;
+    gap: 10px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    }
+
+    .ribbon a {
+    color: white;
+    text-decoration: none;
+    padding: 12px 18px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+    }
+
+    .ribbon a:hover {
+    background-color: rgb(167, 56, 62);
+    text-decoration: underline;
+    }
+
+    footer {
+    background-color: rgb(125, 21, 26);
+    color: rgb(250, 246, 246);
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+    border-top: 2px solid rgb(251, 167, 171);
+    }
+
+    footer a {
+    color: rgb(251, 167, 171);
+    text-decoration: none;
+    margin: 0 10px;
+    }
+
+    footer a:hover {
+    color: white;
+    text-decoration: underline;
+    }
+
+    .quote-box {
+    width: 100%;
+    height: 400px;
+    margin: 10px auto;
+    background-image: url("dagat.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 10px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    }
+
+    .quote {
+    color: white;
+    font-size: 40px;
+    text-align: center;
+    font-weight: bold;
+
+    background-color: rgba(0, 0, 0, 0.45);
+    padding: 20px;
+    border-radius: 10px;
+    }
+    </style>
+    <title>Student Profile</title>
+    </head>
+    
+    <body style=" color:rgb(251, 167, 171)">
+    <h1 style="color:rgb(250, 246, 246); text-align: center; font-size: 300%; background-color:rgb(125, 21, 26)">HOME</h1>
+     <nav class="ribbon">
+    <a href="aboutme.html" target="_self" title="Learn more about me"><h2>About me</h2></a>
+    <a href="educ.html" title="My Educational background"><h2>Educational Background</h2></a>
+    <a href="skills.html" title="Skills I have"><h2>Skills</h2></a>
+    <a href="project.html" title="My Projects"><h2>Projects</h2></a>
+    <a href="caa.html" title="Achivements I earned"><h2>Certificates and Achievements</h2></a>
+    <a href="gallery.html" title="Pictures"><h2>Gallery</h2></a>
+    <a href="resume.html" title="work stuff"><h2>Resume</h2></a>
+    </nav>
+    <h2 style="color:rgb(251, 167, 171); text-align: left; font-size: 200%;">Hi! Welcome to my Page!</h2>
+    <div class="quote-box">
+    <p class="quote">
+        "Being optimistic in a world full of pessimists
+        <br>is one way to continue forward."
+    </p>
+    </div>
+    <hr>
+
+   
+
+    <h2>Contact Me: </h2>
+    <Address>
+    Email Address: kdelarosa@gmail.com<br>
+    Mobile No: 09155663094<br>
+    Facebook: Katrina Marie Dela Rosa<br>
+    LinkedIn: <br>
+    </Address>
+     
+    <h2>Send Me a Message</h2>
+
+        <form action="#" method="post" style="max-width:600px; margin:auto;">
+
+        <label for="fullname">Full Name:</label><br>
+        <input type="text" id="fullname" name="fullname" required
+        style="width:100%; padding:10px; margin:8px 0; border-radius:5px; border:none;"><br>
+
+        <label for="email">Email Address:</label><br>
+        <input type="email" id="email" name="email" required
+        style="width:100%; padding:10px; margin:8px 0; border-radius:5px; border:none;"><br>
+
+        <label for="subject">Subject:</label><br>
+        <input type="text" id="subject" name="subject"
+        style="width:100%; padding:10px; margin:8px 0; border-radius:5px; border:none;"><br>
+
+        <label for="message">Message:</label><br>
+        <textarea id="message" name="message" rows="6" required
+        style="width:100%; padding:10px; margin:8px 0; border-radius:5px; border:none;"></textarea><br>
+
+         <input type="submit" value="Send Message"
+        style="background-color:rgb(125, 21, 26);
+               color:white;
+               padding:12px 20px;
+               border:none;
+               border-radius:5px;
+               cursor:pointer;
+               font-weight:bold;">
+
+        <input type="reset" value="Clear"
+        style="background-color:rgb(167, 56, 62);
+               color:white;
+               padding:12px 20px;
+               border:none;
+               border-radius:5px;
+               cursor:pointer;
+               font-weight:bold;
+               margin-left:10px;">
+        </form>
+
+    <footer>
+        <p>&copy; 2026 Katrina Marie Dela Rosa. All Rights Reserved.</p>
+
+        <p>
+        <a href="aboutme.html">About Me</a> |
+        <a href="educ.html">Education</a> |
+        <a href="skills.html">Skills</a> |
+        <a href="project.html">Projects</a> |
+        <a href="gallery.html">Gallery</a> |
+        <a href="resume.html">Resume</a>
+        </p>
+
+        <p>Follow Me:</p>
+        <p>
+        <a href="https://facebook.com/" target="_blank">Facebook</a> |
+        <a href="https://linkedin.com/" target="_blank">LinkedIn</a> |
+        <a href="mailto:kdelarosa@gmail.com">Email</a>
+        </p>
+
+        <p>Last Updated: July 2026</p>
+    </footer>
+      
+    </body>
+</html>
